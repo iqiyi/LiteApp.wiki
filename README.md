@@ -1,14 +1,14 @@
 # Introduction
 
 <p align="center" >
-  <img src="https://raw.github.com/AFNetworking/AFNetworking/assets/afnetworking-logo.png" alt="AFNetworking" title="AFNetworking">
+  <img src="https://github.com/iqiyi/LiteApp/blob/master/Images/logo.png?raw=true" alt="LiteApp" title="LiteApp">
 </p>
 
 **LiteApp is a high performance mobile cross-platform implementation, The realization of cross-platform functionality is base on webview and provides different ideas and solutions for improve webview performance.**
 
 `LiteApp` dedicates to enable developers to use modern web development experience to build both Android and iOS  with a single codebase. In practice, you can use javascript and modern front-end frameworks to develop mobile apps by using our project.
 
-`LiteApp` keep up with modern development technologies and platform capabilities both for web and native. Productivity and performance can coexist in LiteApp.in our project developer writing on web but  rendering  is just same as rendering native.
+`LiteApp` keep up with modern development technologies and platform capabilities both for web and native. Productivity and performance can coexist in LiteApp.in our project developer writing on web but  rendering  is close to rendering native.
 
 The structure of LiteApp is decoupled, the render engines are separated from the syntax layer. LiteApp rely on [Vue.js](https://vuejs.org/) 
 
@@ -27,7 +27,7 @@ The structure of LiteApp is decoupled, the render engines are separated from the
 `系统架构图`
 
 <div align=center>
-<img src="http://gitlab.qiyi.domain/cross-team/lite-app/raw/master/Images/Architecture.png" alt="Architecture"/>
+<img src="https://github.com/iqiyi/LiteApp/blob/master/Images/Architecture.png?raw=true" alt="Architecture"/>
 </div>`
 
 ## 
@@ -38,7 +38,7 @@ The structure of LiteApp is decoupled, the render engines are separated from the
 
 > <div align=center>
 >
-> <img src="http://gitlab.qiyi.domain/cross-team/lite-app/raw/master/Images/iOS_Video.gif" width = "300" height = "600"  alt="iOS Demo"/>
+> <img src="https://github.com/iqiyi/LiteApp/blob/master/Images/iOS_Video.gif?raw=true" width = "300" height = "300*16/9"  alt="iOS Demo"/>
 >
 > </div>`
 
@@ -46,7 +46,7 @@ The structure of LiteApp is decoupled, the render engines are separated from the
 
 <div align=center>
 
-<img src="http://gitlab.qiyi.domain/cross-team/lite-app/raw/master/Images/Andriod_Video.gif" width = "300" height = "600" alt="Android Demo"/>
+<img src="https://github.com/iqiyi/LiteApp/blob/master/Images/Andriod_Video.gif?raw=true" width = "300" height = "300*16/9" alt="Android Demo"/>
 </div>`
 
 ## Features
@@ -55,15 +55,15 @@ The structure of LiteApp is decoupled, the render engines are separated from the
 - [x] **Load Fast** Fast rendering  for all pages , especially for the first time
 - [x] **Mobile Cross-platform**  Build both Android and iOS  with a single codebase
 - [x] **Asynchronous Threads** the render engines are separated from the syntax layer 
-- [x] **Simple Code**  Little code but powerful
-- [x] **Expandable**   Reserved API for extension and it can add more features
+- [x] **Simple Code**  Few code but powerful
+- [x] **Expandable**   Proprietary API for extension and it can add more features
 - [x] **Complete Documentation** Each section has a corresponding document and easy to understand
 
 ## How To Get Started
 
 - [Download LiteApp](http://10.110.86.160/mc-web-panel/sto/iOS-lite-app.zip) and try out the included Mac and iPhone example apps
-- Read the ["Getting Started" guide](http://gitlab.qiyi.domain/cross-team/lite-app/wikis/iOS-README), or [other articles on the Wiki](http://gitlab.qiyi.domain/cross-team/lite-app/wikis/home)
-- Check out the [documentation](http://gitlab.qiyi.domain/cross-team/lite-app/wikis/home) for a comprehensive look at all of the APIs available in LiteApp
+- Read the ["Getting Started" guide](https://github.com/iqiyi/LiteApp/wiki/Communication/iOS-README), or [other articles on the Wiki](https://github.com/iqiyi/LiteApp/wiki/home)
+- Check out the [documentation](https://github.com/iqiyi/LiteApp/wiki/doucument) for a comprehensive look at all of the APIs available in LiteApp
 
 ## Installation
 
@@ -74,15 +74,15 @@ $ cd liteApp
 
 ## Communication
 
-- If you **need help**, use [Email]() or [Github](https://github.com/iqiyi/LiteApp) . (Tag 'LiteApp')
-- If you'd like to **ask a general question**, use [Email]() or [Github](https://github.com/iqiyi/LiteApp).
+- If you **need help**, use [Email](zhangyanqiang@qiyi.com) or [Github](https://github.com/iqiyi/LiteApp) . (Tag 'LiteApp')
+- If you'd like to **ask a general question**, use [Email](zhangyanqiang@qiyi.com) or [Github](https://github.com/iqiyi/LiteApp).
 - If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
 - If you **have a feature request**, open an issue.
 - If you **want to contribute**, submit a pull request.
 
 ## Performance Test
 
-`LiteApp VS H5 App 结果：首次加载时间减少70%，页面切换时60 FPS`
+`LiteApp VS H5 App Results：70% reduction in first load time，Switch Page is 60 FPS`
 
 | Project   | Loading Time/ms |         Switch Page/fps          |
 | :-------- | :-------------: | :------------------------------: |
@@ -93,7 +93,7 @@ $ cd liteApp
 
 > <div align=center>
 >
-> <img src="http://gitlab.qiyi.domain/cross-team/lite-app/raw/master/Images/liteApp.gif" width = "300" height = "600"  alt="iOS Demo"/>
+> <img src="https://github.com/iqiyi/LiteApp/blob/master/Images/liteApp.gif?raw=true" width = "300" height = "300*16/9"  alt="iOS Demo"/>
 >
 > </div>`
 
@@ -101,22 +101,22 @@ $ cd liteApp
 
 <div align=center>
 
-<img src="http://gitlab.qiyi.domain/cross-team/lite-app/raw/master/Images/html5.gif" width = "300" height = "600" alt="Android Demo"/>
+<img src="https://github.com/iqiyi/LiteApp/blob/master/Images/html5.gif?raw=true" width = "300" height = "300*16/9" alt="Android Demo"/>
 </div>`
 
 ## 
 
 ## Credits
 
-LiteApp was originally created by [Guodong Cheng]()  [Chen Zhang]()  [Jinyuan Zhou]()   [Yanqiang Zhang]() .
+LiteApp was originally created by [Guodong Chen](www.breakerror.com)  [Chen Zhang](https://github.com/zhch0633)  [Jingyuan Zhou](https://github.com/pricelesss)   [Yanqiang Zhang](https://github.com/Richard-zhang-iOS) .
 
-LiteApp's logo was designed by [Guodong Cheng]()
+LiteApp's logo was designed by [Guodong Chen](www.breakerror.com)
 
 And most of all, thanks to LiteApp's Contributors
 
 ### Security Disclosure
 
-If you believe you have identified a security vulnerability with LiteApp, you should report it as soon as possible via email to [Guodong Cheng]() . Please do not post it to a public issue tracker.
+If you believe you have identified a security vulnerability with LiteApp, you can contact  [Guodong Chen](www.breakerror.com) as soon as possible. Please do not post it to a public issue tracker.
 
 ## License
 

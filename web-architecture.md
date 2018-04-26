@@ -82,8 +82,8 @@ Vue.prototype._update = function (vnode: VNode, hydrating?: boolean) {
 #### lite-app改造：原生api与组件
 因为运行于线程的特殊性，没有document，window等浏览器api。
 所以我们为lite-app提供了一套基础的api与组件，具体的列表可以查看
-> api文档
-> 组件文档
+> - [Api文档](http://gitlab.qiyi.domain/cross-team/lite-app/blob/FE/FE/docs/Api.md)
+> - [Component文档](http://gitlab.qiyi.domain/cross-team/lite-app/blob/FE/FE/docs/Component.md)
 ##### 如何实现
 > 目录：liteapp/api/
 
