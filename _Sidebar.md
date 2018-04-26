@@ -1,14 +1,13 @@
 - [What is LiteApp?](README)
-- [Introduction](commom-Introduction)
-- [Getting started](commom-How-To-Get_Started)
+- [Introduction](common-Introduction)
+- [Getting started](common-How-To-Get-Started)
 
 
-- [How To Use](commom-How-To-Use)
-- [Communication](commom-Communication)
-- [Download LiteApp](Download-LiteApp)
+- [Communication](common-Communication)
+- [Download LiteApp](common-Download-LiteApp)
 
 
-- [Documents]()
+- [Documents](common-Documents)
 
   - [Web](Code-of-conduct)
     - [Web Introduction](web-introduction)
@@ -43,5 +42,4 @@
 - [Credits](commom-Credits)
 
   ​
-
 
