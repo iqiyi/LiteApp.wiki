@@ -3,7 +3,7 @@
 # 主要native方法
 
 函数 | 返回类型  | 描述
----|---|---|---
+---|---|---
 createAsyncExecutor() | long  | native初始化
 executeScript(long nativeHandle, String script) | long | 运行JS代码
 disposeAsyncExecutor(long nativeHandle)| void | native结束执行
