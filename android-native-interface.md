@@ -1,6 +1,7 @@
 # 介绍
 小程序Android native层主要基于JSCore。代码由工程师张辰编写并规范。
 # 主要native方法
+
 函数 | 返回类型  | 描述
 ---|---|---|---
 createAsyncExecutor() | long  | native初始化
@@ -14,6 +15,4 @@ protectObjectRef(long nativeHandle, long nativeRefHandle)|void|保护Js对象不
 unprotectObjectRef(long nativeHandle, long nativeRefHandle)| void | 取消JS对象的保护状态，允许通过GC回收。
 deletePurgedContextObjectRef(long nativeRefHandle)| void | delete已经被回收的context对象的native指针。
 callObjectRefFunction(long nativeHandle, long nativeRefHandle, String argument)| long|调用JS的方法，argument即参数。
-   
-# native结构图
-![image](../img/androidNative.png)
+  
