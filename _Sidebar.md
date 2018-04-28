@@ -25,7 +25,7 @@
     - [Android Native view](android-native_View)  
     - [Android Network](android-network)  
     - [Android Page router](android-page_router) 
-    - [Android Page data](http://gitlab.qiyi.domain/cross-team/lite-app/wikis/android-%E7%BB%84%E4%BB%B6-page_data)  
+    - [Android Page data](android-page_data)  
     - [Android Share](android-share)  
     - [Android Short cut](android-short_cut)  
     - [Android Storage](android-storage)  
