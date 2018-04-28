@@ -7,7 +7,7 @@ liteApp是由爱奇艺内部开发的跨平台容器框架，结合了web与nat
 极致体验 ( native ) + 开发效率 ( h5 ) + 快速迭代 ( 动态化 ) = lite-app
 
 #### 10分钟带你体验liteApp开发
-[Web Getting Started](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Getting-Started.md)
+[Web Getting Started](common-How-To-Get-Started)
 
 #### 开发指南
 - [Web Guide](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Guide.md)
