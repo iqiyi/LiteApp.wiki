@@ -10,12 +10,12 @@ liteApp是由爱奇艺内部开发的跨平台容器框架，结合了web与nat
 [Web Getting Started](common-How-To-Get-Started)
 
 #### 开发指南
-- [Web Guide](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Guide.md)
-- [Web Api](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Api.md)
-- [Web Component](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Component.md)
+- [Web Guide](web-guide)
+- [Web Api](web-api)
+- [Web Component](web-component)
 
 #### 框架原理
-[Web Architecture](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Architecture.md)
+[Web Architecture](web-architecture)
 
 #### 进阶使用（api&component的自定义）
-[Web Advanced](https://github.com/iqiyi/LiteApp/blob/master/FE/docs/Advanced.md)
+[Web Advanced](web-advanced)
