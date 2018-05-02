@@ -17,9 +17,56 @@ you may get a problem with installing node-sass , refer to the issue
 
 ---
 ### 3.set app.json
+liteapp-cli will make the bundle with your settings in app.json, so it's important
 
-> app.json具体参数与意义参见：
-> TODO
+param | must | default | meaning
+-- | -- | -- | --
+name | yes | -- | the name of your project
+version.base | yes | -- | base version , set in liteapp-base/base/version.json , 1.2 is now enabled
+version.business | yes | -- | business version , version control of lite-app
+src | yes | "./" | path of code source
+res | yes | "./" | path of static resource
+target | yes | "./" | dist path
+pages | yes | -- | page array
+page.name | yes | -- | your page name
+page.path | yes | -- | your page path in src
+index | no | -- | page name that u want to set index
+tabbar.items | no | -- | tabbar setting
+
+eg : 
+```javascript
+{
+    "name" : "hello-world",
+    "version" : {
+        "business" : "1.0",
+        "base" : "1.2"
+    },
+    "src" : "./src",
+    "res" : "./res",
+    "target" : "./dist",
+    "pages": [
+        {
+            "name": "index",
+            "path": "/entry/index" 
+        }
+    ],
+    "index": "index",
+	"tabbar": {
+		"items": 
+		[
+			{
+				"path" : "index",
+				"unselectedIcon": "/images/tab-home.png",
+				"selectedIcon": "/images/tab-home-selected.png",
+				"title": "首页"
+			}
+		]
+	}
+
+}
+```
+
+
 
 ---
 ### 4.get started
