@@ -1,22 +1,21 @@
-## Getting Started
+## Web Getting Started
 --- 
 ### 1.init project
+with lite-app-init , you can init your project according to following command
 ```
-mkdir my-project   #创建项目目录
-cd my-project   #进入项目
-npm init   #创建package.json
+npm install --save -g lite-app-init #install lite-app-init global
+mkdir my-project   #create your project dir
+cd my-project
+lite-app-init && npm install -d
 ```
 
 ---
-### 2.install liteApp dependencies
-```
-npm i --save liteapp-base@0.0.1 liteapp-cli@^0.0.1
-```
 you may get a problem with installing node-sass , refer to the issue
 > https://github.com/lmk123/blog/issues/28
 
 ---
-### 3.set app.json
+### 3.set your custom app.json 
+lite-app-cli create a default app.json for you , but you may set it yourself
 liteapp-cli will make the bundle with your settings in app.json, so it's important
 
 param | must | default | meaning
@@ -95,11 +94,11 @@ https://locahost:8080/pages/${bundleName}/web.html
     "build": "lite-app --config ./app.json --env prod --target app"
   },
 ```
-##### lite-app cli参数定义
-* config : 配置文件地址
+##### lite-app cli : params
+* config : path to your app.json
 * env 
-1.dev : 调试环境，不会生成具体文件，具备watch功能
-2.prod : 打包，放置于app.json中定义的target目录中
+1.dev : development mode，with file watching and wont create any file in your project
+2.prod : create the package for liteapp native to use
 * target 
-1. app : app端运行（使用native api与组件）
-2. web : web端运行，对native功能做了兼容处理
+1. app : will run in app（use native api & component）
+2. web : will run in web（native api & component will be polyfilled ）
