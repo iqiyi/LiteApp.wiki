@@ -5,7 +5,7 @@
 ### 1.init project
 with lite-app-init , you can init your project according to following command
 ```
-npm install --save -g lite-app-init #install lite-app-init global
+npm install --save -g liteapp-init #install liteapp-init global
 mkdir my-project   #create your project dir
 cd my-project
 lite-app-init && npm install -d
